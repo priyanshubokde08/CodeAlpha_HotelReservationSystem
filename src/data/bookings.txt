@@ -1,0 +1,17 @@
+==================================
+BookingID=BK1001
+CustomerID=C001
+CustomerName=Priyanshu
+Phone=9999988888
+RoomNumber=201
+RoomCategory=Deluxe
+Capacity=3
+Price=2500.0
+CheckIn=30/06/2026
+CheckOut=05/07/2026
+Nights=5
+Amount=12500.0
+PaymentMethod=Cash
+PaymentStatus=Paid
+BookingStatus=Confirmed
+
